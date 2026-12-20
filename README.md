@@ -3,6 +3,7 @@
 [![CI](https://github.com/cango91/Detracktor/actions/workflows/ci.yml/badge.svg)](https://github.com/cango91/Detracktor/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/github/cango91/detracktor/graph/badge.svg?token=00BJ2YAG28)](https://codecov.io/github/cango91/detracktor)
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/cango91/Detracktor?include_prereleases)](https://github.com/cango91/Detracktor/releases)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 A privacy-focused Android application that removes tracking parameters from URLs to protect user privacy and clean up shared links.
 
